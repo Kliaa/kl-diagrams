@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>kl-k3cloud v5.2 架构图 · 交互视图</title>
+  <link rel="stylesheet" href="./viewer.css" />
+</head>
+<body data-svg="./svg/kl-k3cloud-architecture.svg" data-title="kl-k3cloud v5.2 全方位金蝶云星空 AI 智能体架构" data-active="arch">
+  <header class="toolbar">
+    <div class="toolbar-left">
+      <a class="brand" href="./index.html">KL-Diagrams</a>
+      <nav class="tabs">
+        <a class="tab active" href="./kl-k3cloud-architecture.html">kl-k3cloud 架构图</a>
+        <a class="tab" href="./kl-k3-dev-lifecycle.html">kl-k3-dev 五阶段工作流</a>
+      </nav>
+    </div>
+    <div class="toolbar-right">
+      <button class="btn" id="btn-zoom-out" title="缩小">−</button>
+      <span class="zoom-label" id="zoom-label">100%</span>
+      <button class="btn" id="btn-zoom-in" title="放大">+</button>
+      <button class="btn" id="btn-fit" title="自适应画布">适配画布</button>
+      <button class="btn active" id="btn-anim" title="切换流动动效">动效: 开</button>
+      <button class="btn" id="btn-theme" title="切换明暗主题">浅色</button>
+      <a class="btn" href="./svg/kl-k3cloud-architecture.svg" download="kl-k3cloud-architecture.svg">下载 SVG</a>
+    </div>
+  </header>
+  <main id="viewport" class="viewport">
+    <div id="stage" class="stage"></div>
+  </main>
+  <aside id="inspector" class="inspector hidden">
+    <div class="inspector-head">
+      <span id="ins-title" class="ins-title"></span>
+      <button id="ins-close" class="ins-close" title="关闭 (Esc)">×</button>
+    </div>
+    <div id="ins-sub" class="ins-sub"></div>
+    <div id="ins-ctx" class="ins-ctx"></div>
+    <div id="ins-links" class="ins-links"></div>
+  </aside>
+  <div class="hint-bar">滚轮缩放 · 拖拽平移 · 点击任意节点聚焦关联链路 · Esc 清除聚焦</div>
+  <script src="./viewer.js"></script>
+</body>
+</html>
